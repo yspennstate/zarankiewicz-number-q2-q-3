@@ -1,5 +1,7 @@
 # The Zarankiewicz number z(q^2+q-3)
 
+Zenodo: [doi:10.5281/zenodo.24512604](https://doi.org/10.5281/zenodo.24512604) (all versions).
+
 Let z(n) be the largest number of edges in a bipartite graph with n vertices in each part and no cycle of length four.
 Dybizbański, Dzido and Radziszowski showed that z(q^2+q-3) >= q^3+2q^2-6q+2 for every prime power q and conjectured
 that equality holds. The paper proves z(q^2+q-3) <= q^3+2q^2-6q+2 for every integer q >= 2, so equality holds whenever
